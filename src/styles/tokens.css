@@ -1,0 +1,89 @@
+:root {
+  color-scheme: light dark;
+
+  /* Palette — light values derived directly from UX2 Figma design system, dark values high-contrast monochrome */
+  --color-canvas: light-dark(#c9c9c9, #151515);
+  --color-surface: light-dark(#dcdcdc, #212121);
+  --color-surface-panel: light-dark(#dadada, #222222);
+  --color-surface-elevated: light-dark(#e5e5e5, #2c2c2c);
+  --color-surface-muted: light-dark(#d5d5d5, #1b1b1b);
+  --color-nav-active: light-dark(#9e9e9e, #444444);
+  --color-selected: light-dark(#bdbdbd, #3b3b3b);
+  --color-track: light-dark(#bbbbbb, #3f3f3f);
+  --color-bar-fill: light-dark(#444444, #d0d0d0);
+  --color-bar-fill-dash: light-dark(#555555, #c6c6c6);
+  --color-accent-fill: light-dark(#303030, #e5e5e5);
+
+  /* Borders */
+  --color-border: light-dark(#222222, #767676);
+  --color-border-strong: light-dark(#202020, #6a6a6a);
+  --color-border-subtle: light-dark(#787878, #5c5c5c);
+
+  /* Typography colors */
+  --color-text-primary: light-dark(#111111, #f2f2f2);
+  --color-text-strong: light-dark(#0f0f0f, #ffffff);
+  --color-text-secondary: light-dark(#444444, #c2c2c2);
+  --color-text-muted: light-dark(#555555, #a8a8a8);
+  --color-text-on-dark: light-dark(#ffffff, #111111);
+
+  /* Semantic buttons & status */
+  --button-primary: light-dark(#333333, #e5e5e5);
+  --button-primary-hover: light-dark(#1f1f1f, #ffffff);
+  --button-secondary: light-dark(#e5e5e5, #2c2c2c);
+  --button-secondary-hover: light-dark(#d4d4d4, #3a3a3a);
+  --button-selected: light-dark(#bdbdbd, #474747);
+  --button-danger: light-dark(#8c3030, #b83d3d);
+  --button-danger-hover: light-dark(#722323, #cf4a4a);
+  --button-danger-text: #ffffff;
+  --button-border: light-dark(#222222, #7a7a7a);
+  --button-text: light-dark(#111111, #f2f2f2);
+  --button-on-dark: light-dark(#ffffff, #111111);
+  --button-stroke: 1px;
+  --button-radius: 4px;
+  --button-regular-height: 36px;
+  --button-compact-height: 28px;
+
+  /* ON/OFF and notification badges */
+  --badge-on-bg: light-dark(#303030, #e5e5e5);
+  --badge-on-hover: light-dark(#1a1a1a, #ffffff);
+  --badge-on-text: light-dark(#ffffff, #111111);
+  --badge-count-text: light-dark(#ffffff, #111111);
+
+  /* Error / warning accent (high contrast on both themes) */
+  --color-danger: light-dark(#8c3030, #ff9b9b);
+  --color-danger-bg: light-dark(#f1dede, #3a1c1c);
+  --color-focus: light-dark(#111111, #ffffff);
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-card: 12px;
+  --radius-device: 16px;
+  --radius-pill: 999px;
+
+  /* Layout metrics */
+  --topbar-height: 48px;
+  --sidebar-collapsed: 48px;
+  --sidebar-expanded: 190px;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --shadow-modal: light-dark(0 16px 40px 0 rgba(0, 0, 0, 0.18), 0 16px 40px 0 rgba(0, 0, 0, 0.55));
+  --shadow-tactile: light-dark(2px 2px 0 0 #222222, 2px 2px 0 0 #767676);
+  --shadow-tactile-sm: light-dark(0 2px 0 0 #222222, 0 2px 0 0 #767676);
+
+  /* Motion tokens — silky fluid deceleration, zero harsh snapping */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root:has(> head > meta[name='color-scheme'][content='dark']) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name='color-scheme'][content='light']) {
+  color-scheme: light;
+}
